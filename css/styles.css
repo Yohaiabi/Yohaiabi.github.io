@@ -112,47 +112,30 @@ body {
    Project Cards
 ------------------------------------------------------- */
 .project-card {
-  transition: transform 0.25s ease, box-shadow 0.25s;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.35s ease;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
   border: none;
   border-radius: 6px;
   background: #ffffff;
 }
 .project-card:hover {
-  transform: translateY(-6px);
+  transform: translateY(-4px);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
 }
 
-/* --- 16:9 image wrapper (added) --- */
 .project-image-wrapper {
-  position: relative;
   aspect-ratio: 16 / 13;
   overflow: hidden;
   border-top-left-radius: 6px;
   border-top-right-radius: 6px;
 }
 
-.project-image-wrapper img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: fill;
-  object-position: center;
-  transition: transform 0.35s ease;
-}
-
-.project-card:hover .project-image-wrapper img {
-  transform: scale(1.06);
-}
-
-/* --- override old .project-image --- */
 .project-image {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  padding: 0;
-  background: none;
+  object-position: center;
 }
 
 .dark .project-card {
@@ -184,16 +167,28 @@ body {
 }
 
 /* -------------------------------------------------------
-   Reveal Animation
+   Reveal Animation (only when JS is running)
 ------------------------------------------------------- */
-.reveal {
+.js .reveal {
   opacity: 0;
-  transform: translateY(30px);
-  transition: all 0.6s ease;
+  transform: translateY(12px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
 }
-.reveal.show {
+.js .reveal.show {
   opacity: 1;
   transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .project-card,
+  .project-card:hover {
+    transform: none;
+  }
 }
 
 /* -------------------------------------------------------
@@ -242,152 +237,49 @@ body {
 }
 
 /* -------------------------------------------------------
-   Project card 3D tilt
+   Tags (skills + project tech)
 ------------------------------------------------------- */
-.project-card {
-  transform-style: preserve-3d;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.project-card:hover {
-  transform: perspective(800px) rotateX(3deg) translateY(-6px) scale(1.02);
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .project-card,
-  .project-card:hover {
-    transform: none !important;
-  }
-}
-
-.project-card:hover {
-  transform: perspective(600px) rotateX(2deg) translateY(-6px);
-}
-
-/* -------------------------------------------------------
-   Skills Carousel
-------------------------------------------------------- */
-.skills-carousel {
+.skills {
   background: #f8f9fa;
-  overflow: hidden;
-  margin-top: 3rem;
 }
-
-.dark .skills-carousel {
+.dark .skills {
   background: var(--bg-dark-alt);
 }
 
-.skills-track {
+.tag-list {
   display: flex;
-  align-items: center;
-  gap: 4rem;
-  animation: scroll 18s linear infinite;
-  width: calc(200% + 16rem);
-  padding: 0 2rem;
-}
-
-.skill-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  flex-wrap: wrap;
   gap: 0.5rem;
-  padding: 1.5rem 1rem;
-  background: white;
-  border-radius: 12px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  min-width: 140px;
-  text-align: center;
-  flex-shrink: 0;
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
-
-.skill-item:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
-}
-
-.skill-item i {
-  font-size: 2.5rem;
-  color: var(--accent);
-  margin-bottom: 0.5rem;
-}
-
-.skill-item span {
-  font-size: 0.9rem;
-  font-weight: 600;
+.tag-list li {
+  border: 1px solid #d0d7de;
+  border-radius: 999px;
+  background: #fff;
   color: #333;
+  font-weight: 600;
   white-space: nowrap;
 }
-
-.dark .skill-item {
+.skill-tags li {
+  padding: 0.4rem 1rem;
+  font-size: 0.95rem;
+}
+.tech-tags {
+  margin-bottom: 0.75rem;
+}
+.tech-tags li {
+  padding: 0.1rem 0.6rem;
+  font-size: 0.75rem;
+  background: #f1f5f9;
+  border-color: transparent;
+  color: #475569;
+}
+.dark .tag-list li {
   background: var(--bg-dark);
+  border-color: #3a3a3a;
   color: var(--text-light);
-}
-
-.dark .skill-item span {
-  color: var(--text-light);
-}
-
-.dark .skill-item i {
-  color: #4dabf7;
-}
-
-@keyframes scroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(calc(-50% - 8rem));
-  }
-}
-
-/* Pause animation on hover */
-.skills-carousel:hover .skills-track {
-  animation-play-state: paused !important;
-}
-
-.skills-track:hover {
-  animation-play-state: paused !important;
-}
-
-/* Responsive adjustments */
-@media (max-width: 768px) {
-  .skills-track {
-    gap: 3rem;
-  }
-
-  .skill-item {
-    min-width: 120px;
-    padding: 1rem 0.75rem;
-  }
-
-  .skill-item i {
-    font-size: 2rem;
-  }
-
-  .skill-item span {
-    font-size: 0.8rem;
-  }
-}
-
-@media (max-width: 576px) {
-  .skills-track {
-    gap: 2rem;
-  }
-
-  .skill-item {
-    min-width: 100px;
-    padding: 0.75rem 0.5rem;
-  }
-
-  .skill-item i {
-    font-size: 1.5rem;
-  }
-
-  .skill-item span {
-    font-size: 0.7rem;
-  }
 }
 
 /* -------------------------------------------------------

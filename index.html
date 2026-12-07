@@ -40,6 +40,9 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
     />
     <link rel="stylesheet" href="css/styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -137,9 +140,9 @@
               <div
                 class="d-flex flex-wrap justify-content-between align-items-baseline"
               >
-                <h5 class="mb-1">
+                <h3 class="h5 mb-1">
                   RPA Developer · Valor Automation Solutions
-                </h5>
+                </h3>
                 <span class="experience-date">Jan 2026 – Present</span>
               </div>
               <ul class="mb-0 mt-2">
@@ -170,9 +173,9 @@
               <div
                 class="d-flex flex-wrap justify-content-between align-items-baseline"
               >
-                <h5 class="mb-1">
+                <h3 class="h5 mb-1">
                   B.Sc. Information Systems, Data Science specialization
-                </h5>
+                </h3>
                 <span class="experience-date">2022 – 2025</span>
               </div>
               <p class="mb-0 mt-1">Max Stern Yezreel Valley College</p>
@@ -182,77 +185,23 @@
       </div>
     </section>
 
-    <!-- ===== Skills Carousel ===== -->
-    <section id="skills" class="skills-carousel py-5">
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="skills py-5">
       <div class="container">
-        <h2 class="text-center mb-5 reveal">Technologies & Skills</h2>
-        <div class="skills-track">
-          <div class="skill-item">
-            <i class="fas fa-robot"></i>
-            <span>UiPath</span>
-          </div>
-          <div class="skill-item">
-            <i class="fas fa-plug"></i>
-            <span>REST APIs</span>
-          </div>
-          <div class="skill-item">
-            <i class="fab fa-python"></i>
-            <span>Python</span>
-          </div>
-          <div class="skill-item">
-            <i class="fas fa-database"></i>
-            <span>SQL</span>
-          </div>
-          <div class="skill-item">
-            <i class="fab fa-java"></i>
-            <span>Java</span>
-          </div>
-          <div class="skill-item">
-            <i class="fab fa-react"></i>
-            <span>React</span>
-          </div>
-          <div class="skill-item">
-            <i class="fas fa-flask"></i>
-            <span>Flask</span>
-          </div>
-          <div class="skill-item">
-            <i class="fas fa-eye"></i>
-            <span>Computer Vision</span>
-          </div>
-          <!-- Duplicate for seamless loop -->
-          <div class="skill-item">
-            <i class="fas fa-robot"></i>
-            <span>UiPath</span>
-          </div>
-          <div class="skill-item">
-            <i class="fas fa-plug"></i>
-            <span>REST APIs</span>
-          </div>
-          <div class="skill-item">
-            <i class="fab fa-python"></i>
-            <span>Python</span>
-          </div>
-          <div class="skill-item">
-            <i class="fas fa-database"></i>
-            <span>SQL</span>
-          </div>
-          <div class="skill-item">
-            <i class="fab fa-java"></i>
-            <span>Java</span>
-          </div>
-          <div class="skill-item">
-            <i class="fab fa-react"></i>
-            <span>React</span>
-          </div>
-          <div class="skill-item">
-            <i class="fas fa-flask"></i>
-            <span>Flask</span>
-          </div>
-          <div class="skill-item">
-            <i class="fas fa-eye"></i>
-            <span>Computer Vision</span>
-          </div>
-        </div>
+        <h2 class="text-center mb-4 reveal">Technologies &amp; Skills</h2>
+        <ul class="tag-list skill-tags justify-content-center reveal">
+          <li>UiPath</li>
+          <li>REFramework</li>
+          <li>Orchestrator</li>
+          <li>REST APIs</li>
+          <li>Python</li>
+          <li>SQL</li>
+          <li>Java</li>
+          <li>React</li>
+          <li>Flask</li>
+          <li>PostgreSQL</li>
+          <li>Computer Vision</li>
+        </ul>
       </div>
     </section>
 
@@ -268,14 +217,20 @@
               <!-- wrapper -->
               <div class="project-image-wrapper">
                 <img
-                  src="assets/mealVision.png"
+                  src="assets/mealVision.webp"
                   class="project-image"
                   alt="MealVision platform"
                   loading="lazy"
                 />
               </div>
               <div class="card-body">
-                <h5 class="card-title">MealVision (Vue + Flask, YOLOv10s)</h5>
+                <h3 class="card-title h5">MealVision</h3>
+                <ul class="tag-list tech-tags">
+                  <li>Vue</li>
+                  <li>Flask</li>
+                  <li>YOLOv10s</li>
+                  <li>Gemini API</li>
+                </ul>
                 <p class="card-text text-muted">
                   Team final project. Upload a photo or short video of your
                   pantry: a <strong>YOLOv10s</strong> model fine-tuned on our
@@ -306,14 +261,20 @@
             <div class="card h-100 project-card reveal">
               <div class="project-image-wrapper">
                 <img
-                  src="assets/chalk.png"
+                  src="assets/chalk.webp"
                   class="project-image"
                   alt="Chalk workout tracker"
                   loading="lazy"
                 />
               </div>
               <div class="card-body">
-                <h5 class="card-title">Chalk – Workout Tracker (React + Flask)</h5>
+                <h3 class="card-title h5">Chalk – Workout Tracker</h3>
+                <ul class="tag-list tech-tags">
+                  <li>React</li>
+                  <li>Flask</li>
+                  <li>PostgreSQL</li>
+                  <li>PWA</li>
+                </ul>
                 <p class="card-text text-muted">
                   Installable, mobile-first PWA for logging workouts between
                   sets: plans, exercises, weight in kg or lb, sets and reps.
@@ -337,14 +298,19 @@
             <div class="card h-100 project-card reveal">
               <div class="project-image-wrapper">
                 <img
-                  src="assets/weather-analysis.png"
+                  src="assets/weather-analysis.webp"
                   class="project-image"
                   alt="OpenWeather Analysis"
                   loading="lazy"
                 />
               </div>
               <div class="card-body">
-                <h5 class="card-title">OpenWeather API Data Analysis</h5>
+                <h3 class="card-title h5">OpenWeather Data Analysis</h3>
+                <ul class="tag-list tech-tags">
+                  <li>Python</li>
+                  <li>Pandas</li>
+                  <li>Matplotlib</li>
+                </ul>
                 <p class="card-text text-muted">
                   Colab notebook that pulls weather data from the OpenWeather
                   API and analyses it with Python, Pandas and
@@ -367,14 +333,18 @@
               <!-- wrapper -->
               <div class="project-image-wrapper">
                 <img
-                  src="assets/fun-facts.png"
+                  src="assets/fun-facts.webp"
                   class="project-image"
                   alt="Fun Facts App"
                   loading="lazy"
                 />
               </div>
               <div class="card-body">
-                <h5 class="card-title">Fun Facts Web App (React)</h5>
+                <h3 class="card-title h5">Fun Facts</h3>
+                <ul class="tag-list tech-tags">
+                  <li>React</li>
+                  <li>Supabase</li>
+                </ul>
                 <p class="card-text text-muted">
                   Full-stack React application for sharing interesting facts.
                   Users can browse, vote with emojis, add facts, and filter by
