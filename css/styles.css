@@ -50,6 +50,36 @@ body {
   margin-top: 15px;
 }
 
+.hero .hero-tagline {
+  max-width: 620px;
+  font-size: 1.05rem;
+  margin-top: 0;
+  opacity: 0.9;
+}
+
+/* -------------------------------------------------------
+   Experience
+------------------------------------------------------- */
+.experience-item {
+  border-left: 3px solid var(--accent);
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  margin-bottom: 2rem;
+}
+.experience-item:last-child {
+  margin-bottom: 0;
+}
+.experience-item li {
+  margin-bottom: 0.4rem;
+}
+.experience-date {
+  color: #6c757d;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+.dark .experience-date {
+  color: #adb5bd;
+}
+
 /* -------------------------------------------------------
    Navbar
 ------------------------------------------------------- */

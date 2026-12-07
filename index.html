@@ -5,29 +5,29 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portfolio of Yohai Abramovitz – projects in Data Science, Java, React and AI."
+      content="Yohai Abramovitz – Automation Developer. UiPath, API and ERP integrations in production, plus Python, React and AI projects."
     />
     <link rel="icon" type="image/png" href="assets/favicon.png" />
-    <title>Yohai Abramovitz | Portfolio</title>
+    <title>Yohai Abramovitz | Automation Developer</title>
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Yohai Abramovitz | Portfolio" />
+    <meta property="og:title" content="Yohai Abramovitz | Automation Developer" />
     <meta
       property="og:description"
-      content="Selected projects in Data Science, Java & Web."
+      content="Automation Developer – UiPath, API integrations, Python and React projects."
     />
-    <meta property="og:image" content="assets/preview.png" />
+    <meta property="og:image" content="https://yohaiabi.github.io/assets/preview.png" />
     <meta property="og:url" content="https://yohaiabi.github.io/" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Yohai Abramovitz | Portfolio" />
+    <meta name="twitter:title" content="Yohai Abramovitz | Automation Developer" />
     <meta
       name="twitter:description"
-      content="Selected projects in Data Science, Java & Web."
+      content="Automation Developer – UiPath, API integrations, Python and React projects."
     />
-    <meta name="twitter:image" content="assets/preview.png" />
+    <meta name="twitter:image" content="https://yohaiabi.github.io/assets/preview.png" />
     <!-- Favicon -->
     <link rel="icon" href="favicon.ico" />
     <!-- Bootstrap & custom CSS -->
@@ -45,6 +45,7 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Yohai Abramovitz",
+        "jobTitle": "Automation Developer",
         "url": "https://yohaiabi.github.io",
         "sameAs": [
           "https://github.com/Yohaiabi",
@@ -87,6 +88,9 @@
         <div class="collapse navbar-collapse" id="navbarNav">
           <ul class="navbar-nav ms-auto">
             <li class="nav-item">
+              <a class="nav-link" href="#experience">Experience</a>
+            </li>
+            <li class="nav-item">
               <a class="nav-link" href="#projects">Projects</a>
             </li>
             <li class="nav-item">
@@ -110,15 +114,73 @@
     <header class="hero text-center py-5">
       <div class="container">
         <h1 class="display-4 fw-bold mb-2">Yohai Abramovitz</h1>
-        <p class="lead mb-3">
-          Information Systems Graduate<br /><span class="small"
-            >Data Science</span
-          >
+        <p class="lead mb-3">Automation Developer</p>
+        <p class="hero-tagline mx-auto mb-0">
+          I build production automations that connect legacy ERP systems, APIs
+          and web apps. UiPath at work; Python, Flask and React in my own
+          projects.
         </p>
 
-        <a href="#projects" class="btn btn-primary mt-3">View Projects</a>
+        <a href="#projects" class="btn btn-primary mt-4">View Projects</a>
+        <a href="#contact" class="btn btn-outline-light mt-4 ms-2">Contact</a>
       </div>
     </header>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4 reveal">Experience</h2>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-9">
+            <div class="experience-item reveal">
+              <div
+                class="d-flex flex-wrap justify-content-between align-items-baseline"
+              >
+                <h5 class="mb-1">
+                  RPA Developer · Valor Automation Solutions
+                </h5>
+                <span class="experience-date">Jan 2026 – Present</span>
+              </div>
+              <ul class="mb-0 mt-2">
+                <li>
+                  Sole developer for the company's main enterprise client, a
+                  large metals manufacturer: designed, built and maintain 4+
+                  production processes for price lists and orders on a legacy
+                  Microsoft Dynamics AX system.
+                </li>
+                <li>
+                  Build on <strong>UiPath</strong> REFramework with
+                  dispatcher/performer flows, transactional queues and
+                  Orchestrator assets and triggers.
+                </li>
+                <li>
+                  Integrate <strong>REST APIs</strong> and webhooks (Google
+                  Maps, SMS gateway) and build UiPath Apps screens that let
+                  business users launch and chain processes.
+                </li>
+                <li>
+                  Own production monitoring and bug fixing, including support
+                  for a second client's live automations.
+                </li>
+              </ul>
+            </div>
+
+            <div class="experience-item reveal">
+              <div
+                class="d-flex flex-wrap justify-content-between align-items-baseline"
+              >
+                <h5 class="mb-1">
+                  B.Sc. Information Systems, Data Science specialization
+                </h5>
+                <span class="experience-date">2022 – 2025</span>
+              </div>
+              <p class="mb-0 mt-1">Max Stern Yezreel Valley College</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- ===== Skills Carousel ===== -->
     <section id="skills" class="skills-carousel py-5">
@@ -126,69 +188,69 @@
         <h2 class="text-center mb-5 reveal">Technologies & Skills</h2>
         <div class="skills-track">
           <div class="skill-item">
+            <i class="fas fa-robot"></i>
+            <span>UiPath</span>
+          </div>
+          <div class="skill-item">
+            <i class="fas fa-plug"></i>
+            <span>REST APIs</span>
+          </div>
+          <div class="skill-item">
             <i class="fab fa-python"></i>
             <span>Python</span>
-          </div>
-          <div class="skill-item">
-            <i class="fab fa-java"></i>
-            <span>Java</span>
-          </div>
-          <div class="skill-item">
-            <i class="fas fa-chart-line"></i>
-            <span>R</span>
           </div>
           <div class="skill-item">
             <i class="fas fa-database"></i>
             <span>SQL</span>
           </div>
           <div class="skill-item">
-            <i class="fas fa-brain"></i>
-            <span>Machine Learning</span>
+            <i class="fab fa-java"></i>
+            <span>Java</span>
           </div>
           <div class="skill-item">
-            <i class="fas fa-network-wired"></i>
-            <span>Deep Learning</span>
+            <i class="fab fa-react"></i>
+            <span>React</span>
+          </div>
+          <div class="skill-item">
+            <i class="fas fa-flask"></i>
+            <span>Flask</span>
           </div>
           <div class="skill-item">
             <i class="fas fa-eye"></i>
             <span>Computer Vision</span>
-          </div>
-          <div class="skill-item">
-            <i class="fas fa-chart-bar"></i>
-            <span>Power BI</span>
           </div>
           <!-- Duplicate for seamless loop -->
           <div class="skill-item">
+            <i class="fas fa-robot"></i>
+            <span>UiPath</span>
+          </div>
+          <div class="skill-item">
+            <i class="fas fa-plug"></i>
+            <span>REST APIs</span>
+          </div>
+          <div class="skill-item">
             <i class="fab fa-python"></i>
             <span>Python</span>
-          </div>
-          <div class="skill-item">
-            <i class="fab fa-java"></i>
-            <span>Java</span>
-          </div>
-          <div class="skill-item">
-            <i class="fas fa-chart-line"></i>
-            <span>R</span>
           </div>
           <div class="skill-item">
             <i class="fas fa-database"></i>
             <span>SQL</span>
           </div>
           <div class="skill-item">
-            <i class="fas fa-brain"></i>
-            <span>Machine Learning</span>
+            <i class="fab fa-java"></i>
+            <span>Java</span>
           </div>
           <div class="skill-item">
-            <i class="fas fa-network-wired"></i>
-            <span>Deep Learning</span>
+            <i class="fab fa-react"></i>
+            <span>React</span>
+          </div>
+          <div class="skill-item">
+            <i class="fas fa-flask"></i>
+            <span>Flask</span>
           </div>
           <div class="skill-item">
             <i class="fas fa-eye"></i>
             <span>Computer Vision</span>
-          </div>
-          <div class="skill-item">
-            <i class="fas fa-chart-bar"></i>
-            <span>Power BI</span>
           </div>
         </div>
       </div>
@@ -199,9 +261,9 @@
       <div class="container">
         <h2 class="text-center mb-4 reveal">Projects</h2>
 
-        <div class="row g-4">
+        <div class="row g-4 justify-content-center">
           <!-- Project 1 – MealVision -->
-          <div class="col-md-6 col-lg-4">
+          <div class="col-md-6 col-xl-5">
             <div class="card h-100 project-card reveal">
               <!-- wrapper -->
               <div class="project-image-wrapper">
@@ -215,10 +277,11 @@
               <div class="card-body">
                 <h5 class="card-title">MealVision (Vue + Flask, YOLOv10s)</h5>
                 <p class="card-text text-muted">
-                  AI kitchen companion that turns your pantry into meals. Upload
-                  a photo or short video via custom-trained
-                  <strong>YOLOv10s</strong> detects ingredients and returns
-                  cookable recipes with dish visuals.
+                  Team final project. Upload a photo or short video of your
+                  pantry: a <strong>YOLOv10s</strong> model fine-tuned on our
+                  own food images detects the ingredients, and the Gemini API
+                  returns recipes with dish visuals. Flask backend deployed on
+                  a cloud VM with Nginx and Gunicorn.
                 </p>
                 <a
                   href="https://mealvision.vercel.app/"
@@ -239,7 +302,7 @@
           </div>
 
           <!-- Project 2 – Chalk -->
-          <div class="col-md-6 col-lg-4">
+          <div class="col-md-6 col-xl-5">
             <div class="card h-100 project-card reveal">
               <div class="project-image-wrapper">
                 <img
@@ -270,7 +333,7 @@
           </div>
 
           <!-- Project 3 – Weather analysis -->
-          <div class="col-md-6 col-lg-4">
+          <div class="col-md-6 col-xl-5">
             <div class="card h-100 project-card reveal">
               <div class="project-image-wrapper">
                 <img
@@ -283,23 +346,23 @@
               <div class="card-body">
                 <h5 class="card-title">OpenWeather API Data Analysis</h5>
                 <p class="card-text text-muted">
-                  Colab notebook analysing weather data from OpenWeather API
-                  with Python and <strong>Matplotlib</strong>, producing
-                  insightful visualisations and summaries.
+                  Colab notebook that pulls weather data from the OpenWeather
+                  API and analyses it with Python, Pandas and
+                  <strong>Matplotlib</strong>.
                 </p>
                 <a
                   href="https://colab.research.google.com/drive/1MvvogiVW--x4EPU88Jm782-PeiOEFfAd"
                   class="btn btn-primary"
                   target="_blank"
                   rel="noopener noreferrer"
-                  >Live Demo</a
+                  >Open Notebook</a
                 >
               </div>
             </div>
           </div>
 
           <!-- Project 4 – React -->
-          <div class="col-md-6 col-lg-4">
+          <div class="col-md-6 col-xl-5">
             <div class="card h-100 project-card reveal">
               <!-- wrapper -->
               <div class="project-image-wrapper">
@@ -336,57 +399,6 @@
             </div>
           </div>
 
-          <!-- Project 5 – Java -->
-          <div class="col-md-6 col-lg-4">
-            <div class="card h-100 project-card reveal">
-              <div class="project-image-wrapper">
-                <img
-                  src="assets/football-manager.png"
-                  class="project-image"
-                  alt="Football Tournament Manager"
-                  loading="lazy"
-                />
-              </div>
-              <div class="card-body">
-                <h5 class="card-title">Football Tournament Manager</h5>
-                <p class="card-text text-muted">
-                  Java-based CLI system for managing football tournaments via
-                  structured <strong>input/output</strong> files. Implements OOP
-                  design, enums, generics and collections to handle teams,
-                  players and matches.
-                </p>
-                <a
-                  href="https://github.com/Yohaiabi/football-tournament-system"
-                  class="btn btn-outline-secondary github-btn"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >GitHub</a
-                >
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 6 – Hotel agent -->
-          <div class="col-md-6 col-lg-4">
-            <div class="card h-100 project-card reveal">
-              <div class="project-image-wrapper">
-                <img
-                  src="assets/hotel-agent.png"
-                  class="project-image"
-                  alt="Hotel Search Agent"
-                  loading="lazy"
-                />
-              </div>
-              <div class="card-body">
-                <h5 class="card-title">Hotel Search Agent (WIP)</h5>
-                <p class="card-text">
-                  Interactive AI chatbot that leverages Hotels.com API, Geoapify
-                  geocoding and <strong>LLM chains</strong> to provide
-                  personalised hotel recommendations and price alerts.
-                </p>
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </section>
@@ -396,10 +408,13 @@
       <div class="container">
         <h2 class="text-center mb-4 reveal">Contact</h2>
         <p class="text-center text-muted mb-4">
-          Feel free to connect with me through the links below.
+          Email me or connect through the links below.
         </p>
 
-        <div class="d-flex justify-content-center gap-3 reveal">
+        <div class="d-flex flex-wrap justify-content-center gap-3 reveal">
+          <a href="mailto:yohai141@gmail.com" class="btn btn-primary"
+            >yohai141@gmail.com</a
+          >
           <a
             href="https://github.com/Yohaiabi"
             class="btn btn-outline-secondary github-btn"
@@ -409,7 +424,7 @@
           >
           <a
             href="https://www.linkedin.com/in/yohaii/"
-            class="btn dark-linkedin btn-primary"
+            class="btn linkedin-btn btn-primary"
             target="_blank"
             rel="noopener noreferrer"
             >LinkedIn</a
