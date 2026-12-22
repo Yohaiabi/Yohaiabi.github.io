@@ -27,6 +27,34 @@ body {
   color: var(--text-light);
 }
 
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  padding: 0.5rem 1rem;
+  background: #fff;
+  color: #212529;
+}
+.skip-link:focus {
+  left: 0;
+}
+main:focus {
+  outline: none;
+}
+
+.section-alt {
+  background: #f8f9fa;
+}
+.dark .section-alt {
+  background: var(--bg-dark-alt);
+}
+
+.about-text {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
 /* -------------------------------------------------------
    Hero
 ------------------------------------------------------- */
@@ -70,6 +98,17 @@ body {
 }
 .experience-item li {
   margin-bottom: 0.4rem;
+}
+.experience-sub {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6c757d;
+  margin: 1rem 0 0.5rem;
+}
+.dark .experience-sub {
+  color: #adb5bd;
 }
 .experience-date {
   color: #6c757d;
@@ -239,10 +278,13 @@ body {
 /* -------------------------------------------------------
    Tags (skills + project tech)
 ------------------------------------------------------- */
-.skills {
-  background: #f8f9fa;
+.skill-group {
+  background: #fff;
+  border-radius: 6px;
+  padding: 1.25rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
 }
-.dark .skills {
+.dark .skill-group {
   background: var(--bg-dark-alt);
 }
 
@@ -263,8 +305,8 @@ body {
   white-space: nowrap;
 }
 .skill-tags li {
-  padding: 0.4rem 1rem;
-  font-size: 0.95rem;
+  padding: 0.3rem 0.85rem;
+  font-size: 0.9rem;
 }
 .tech-tags {
   margin-bottom: 0.75rem;
