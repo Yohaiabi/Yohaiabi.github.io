@@ -20,8 +20,15 @@ document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 document.querySelectorAll('a[href^="#"]').forEach((link) => {
   link.addEventListener("click", (ev) => {
     ev.preventDefault();
-    const target = document.querySelector(link.getAttribute("href"));
-    target && target.scrollIntoView({ behavior: "smooth" });
+    const hash = link.getAttribute("href");
+    if (hash === "#") {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+      return;
+    }
+    const target = document.querySelector(hash);
+    if (!target) return;
+    target.scrollIntoView({ behavior: "smooth" });
+    if (target.hasAttribute("tabindex")) target.focus({ preventScroll: true });
   });
 });
 
